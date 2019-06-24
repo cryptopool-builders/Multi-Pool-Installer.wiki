@@ -1,3 +1,5 @@
+There are many custom written commands to make your life a bit easier. Make sure you learn them and how to properly use them.
+
 ### motd
 
 type ```motd``` on any command line to refresh the system information. 
