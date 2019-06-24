@@ -4,7 +4,7 @@ There are many custom written commands to make your life a bit easier. Make sure
 
 _sudo_ does **NOT** need to be used on any commands YiiMP related or for any coin daemon commands. 
 
-The **ONLY** time you will use sudo is for direct system commands such as, 
+The **ONLY** time you will use _sudo_ is for direct system commands such as, 
 
 ```sudo apt-get update, sudo apt-get upgrade, sudo reboot, sudo nano filename, copying any files to /usr/bin, etc ```
 
