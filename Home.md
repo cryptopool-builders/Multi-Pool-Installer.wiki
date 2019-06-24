@@ -2,8 +2,7 @@ Welcome to the Multi Pool Installer wiki!
 
 ## General Information
 
-- [Supported Exchanges](https://github.com/ccxt/ccxt/wiki/Exchange-Markets)
-- [Exchanges By Country](https://github.com/ccxt/ccxt/wiki/Exchange-Markets-By-Country)
+- [Server Requirments](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Server-Requirments)
 
 ## How To Install
 
@@ -22,3 +21,7 @@ Welcome to the Multi Pool Installer wiki!
 ## Troubleshooting
 
 - [Frequently Asked Questions](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ)
+
+## Donations
+
+- [Donations](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Donations)
