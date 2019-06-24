@@ -1,5 +1,11 @@
 There are many custom written commands to make your life a bit easier. Make sure you learn them and how to properly use them.
 
+### sudo
+
+_sudo_ does **NOT** need to be used on any commands YiiMP related or for any coin daemon commands. The **ONLY** time you will use sudo is for direct system commands such as, 
+
+```sudo apt-get update, sudo apt-get upgrade, sudo reboot, sudo nano filename, copying any files to /usr/bin, etc ```
+
 ### motd
 
 type ```motd``` on any command line to refresh the system information. 
