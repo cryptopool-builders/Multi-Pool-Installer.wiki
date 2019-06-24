@@ -14,11 +14,11 @@ Welcome to the Multi Pool Installer wiki!
 ## How To Use
 
 - [User Manual](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual)
-  - [motd](https://github.com/ccxt/ccxt/wiki/Manual#motd)
-  - [addport](https://github.com/ccxt/ccxt/wiki/Manual#addport)
-  - [stratum.symbol](https://github.com/ccxt/ccxt/wiki/Manual#stratum-symbol)
-  - [daemonbuilder](https://github.com/ccxt/ccxt/wiki/Manual#daemonbuilder)
-    - [fixing build errors](https://github.com/ccxt/ccxt/wiki/Manual#fixing-build-errors)
+  - [motd](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#motd)
+  - [addport](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport)
+  - [stratum.symbol](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratum-symbol)
+  - [daemonbuilder](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#daemonbuilder)
+    - [fixing build errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#fixing-build-errors)
     
 ## Troubleshooting
 
