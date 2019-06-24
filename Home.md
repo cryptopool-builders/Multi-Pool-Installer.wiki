@@ -17,7 +17,7 @@ Welcome to the Multi Pool Installer wiki!
   - [When to use sudo](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#sudo)
   - [motd](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#motd)
   - [addport Single Server](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport)
-  - [addport Multi Server](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport-multi)
+  - [addport Multiple Stratums](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport-multiple-stratums)
   - [stratum.symbol](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratum.symbol)
   - [daemonbuilder](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#daemonbuilder)
     - [fixing build errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#fixing-build-errors)
