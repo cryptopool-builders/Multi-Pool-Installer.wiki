@@ -16,7 +16,7 @@ After the new user is created you **MUST reboot** the server and log in as that 
 
 The Yiimp Single Server Install is recommend for private or very small pools. It is recommended to have at least 4GB ram in order to function properly.
 
-You can choose to install YiiMP with or without WireGuard. Installing it with out WireGuard will make any future expansion a lot more difficult. So if you plan on adding more servers to your network in the future, select to install with WireGuard. This will allow you to easily add more servers. 
+You can choose to install YiiMP with or without WireGuard. Installing it with out WireGuard will make any future expansion a lot more difficult. So if you plan on adding more servers to your network in the future, select to install with WireGuard. 
 
 Setup is automated after the following questions are answered:
 
