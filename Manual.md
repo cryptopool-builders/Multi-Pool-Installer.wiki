@@ -26,6 +26,20 @@ It will also create a new file called stratum.symbol (stratum.btc) in the same d
 
 _addport_ will automatically start the new stratum once it is created.
 
+### addport multiple stratums
+
+If you have setup multiple stratum servers, then you will really love _addport_! You will need to do the following steps to get it setup fully. 
+
+Run these commands to get it setup:
+
+```sudo mv /usr/bin/addport /usr/bin/addport.single```
+
+```sudo mv /usr/bin/addport.multi /usr/bin/addport```
+
+```sudo nano /usr/bin/addport```
+
+and add your server login credentials for each of your stratum servers. The file is setup with a total of three stratum servers. If you are adding more then that additional edits will be needed. These edit can be found in the _addport_ file itself.
+
 ### stratum.symbol
 
 The _stratum.symbol_ is the new internal command to easily start | stop | restart you coin stratum screen. 
