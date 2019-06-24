@@ -16,7 +16,7 @@ Welcome to the Multi Pool Installer wiki!
 - [User Manual](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual)
   - [addport](https://github.com/ccxt/ccxt/wiki/Manual#addport)
   - [daemonbuilder](https://github.com/ccxt/ccxt/wiki/Manual#daemonbuilder)
-    - [Sub Section](https://github.com/ccxt/ccxt/wiki/Manual#implicit-api-methods)
+    - [fixing build errors](https://github.com/ccxt/ccxt/wiki/Manual#fixing-build-errors)
     
 ## Troubleshooting
 
