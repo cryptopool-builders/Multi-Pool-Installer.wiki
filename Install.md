@@ -40,7 +40,7 @@ Installation will take about 25 minutes to fully complete. You will get a messag
 After rebooting the server log back in to your user account. And you will be greeted by the following screen:
 
 <p align="center">
-  <img src="./.assets/first_reboot.png" alt="first_reboot"
+  <img src="https://github.com/cryptopool-builders/Multi-Pool-Installer/blob/master/.assets/first_reboot.png" alt="first_reboot"
        width="771" height="635">
 </p>
 
@@ -51,7 +51,7 @@ motd
 and you should see this:
 
 <p align="center">
-  <img src="./.assets/running.png" alt="running"
+  <img src="https://github.com/cryptopool-builders/Multi-Pool-Installer/blob/master/.assets/running.png" alt="running"
        width="740" height="655">
 </p>
 
