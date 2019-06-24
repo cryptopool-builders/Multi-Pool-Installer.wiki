@@ -1,1 +1,15 @@
-.
+### motd
+
+type ```motd``` on any command line to refresh the system information. 
+
+### addport
+
+If you are using dedicated coin ports the _addport_ command easily allows you to setup your new coins dedicated port and stratum config and screen start files. 
+
+You will first be asked for the coins symbol, this **MUST** be entered in all UPPER case. 
+
+You will then be asked for the coins algo, the **MUST** be entered in all lower case. It also has to match exactly the way the algos stratum.conf is in YiiMP. For example the stratum.conf for sha256 is sha and not sha256. So you would enter sha.
+
+Once you enter those two bits of information, _addport_ will randomly select an open port between ports 2768 through 6999. It will create the new stratum.config as symbol.algo.conf in the /home/crypto-data/yiimp/site/stratum/config directory. 
+
+It will also create a new file called stratum.symbol in the same directory and also in /usr/bin. 
