@@ -40,6 +40,8 @@ Run these commands to get it setup:
 
 and add your server login credentials for each of your stratum servers. The file is setup with a total of three stratum servers. If you are adding more then that additional edits will be needed. These edit can be found in the _addport_ file itself.
 
+You will **ONLY** run _addport_ on your first primary stratum server!! _addport_ will create all the needed files on your additional stratum servers automatically.
+
 ### stratum.symbol
 
 The _stratum.symbol_ is the new internal command to easily start | stop | restart you coin stratum screen. 
