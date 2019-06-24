@@ -13,3 +13,17 @@ You will then be asked for the coins algo, the **MUST** be entered in all lower 
 Once you enter those two bits of information, _addport_ will randomly select an open port between ports 2768 through 6999. It will create the new stratum.config as symbol.algo.conf in the /home/crypto-data/yiimp/site/stratum/config directory. 
 
 It will also create a new file called stratum.symbol in the same directory and also in /usr/bin. 
+
+### stratum.symbol
+
+The _stratum.symbol_ is the new internal command to easily start | stop | restart you coin stratum screen. 
+
+Usage for the command is:
+
+```stratum.symbol start | stop | restart symbol```
+
+So for example BTC would be:
+
+```startum.btc start btc```
+
+From there you can use _screen -r btc_ to view the stratum screen for that coin. 
