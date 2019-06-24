@@ -78,3 +78,5 @@ sudo ufw allow port number
 ```
 
 From there your YiiMP Single Server installation is fully completed. You can now go to example.com/site/AdminPortal to access your admin section and start adding your coins.
+
+### YiiMP Multi Server
