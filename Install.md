@@ -12,3 +12,7 @@ This will prompt you to create a new user account, it has to be a new account. I
 
 After the new user is created you **MUST reboot** the server and log in as that newly created user. Do NOT _su_ to the user and try to continue, the installer will not let you. 
 
+### YiiMP Single Server
+
+The Yiimp Single Server Install is recommend for private or very small pools. It is recommended to have at least 4GB ram in order to function properly.
+
