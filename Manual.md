@@ -10,11 +10,21 @@ The **ONLY** time you will use _sudo_ is for direct system commands such as,
 
 ### motd
 
-type ```motd``` on any command line to refresh the system information. 
+_motd_ on any command line to refresh the system information. 
+
+### stratum
+
+_stratum_ command is used to start a specific algo on non dedicated coin port enabled servers. 
+
+```stratum start | stop | restart algo```
+
+New algos that have been added since the creation of the _stratum_ command file will need to be manually added to the file for them to work.
+
+Do not confuse this with the YiiMP stratum file located in /home/crypto-data/yiimp/site/stratum
 
 ### addport
 
-If you are using dedicated coin ports the _addport_ command easily allows you to setup your new coins dedicated port and stratum config and screen start files. 
+If you are using dedicated coin ports the _addport_ command easily allows you to setup your new coins dedicated port, stratum config, and screen start files. 
 
 You will first be asked for the coins symbol, this **MUST** be entered in all UPPER case. 
 
@@ -26,11 +36,11 @@ It will also create a new file called stratum.symbol (stratum.btc) in the same d
 
 _addport_ will automatically start the new stratum once it is created.
 
-### addport multiple stratums
+### addport multiple stratum
 
 If you have setup multiple stratum servers, then you will really love _addport_! You will need to do the following steps to get it setup fully. 
 
-Run these commands to get it setup:
+Run these commands on your primary stratum server to get it setup:
 
 ```sudo mv /usr/bin/addport /usr/bin/addport.single```
 
@@ -44,7 +54,7 @@ You will **ONLY** run _addport_ on your first primary stratum server!! _addport_
 
 ### stratum.symbol
 
-The _stratum.symbol_ is the new internal command to easily start | stop | restart you coin stratum screen. 
+The _stratum.symbol_ command is used to easily start | stop | restart you dedicated coin stratum screen. 
 
 Usage for the command is:
 
