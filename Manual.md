@@ -12,7 +12,7 @@ I know on the other installer it has you use sudo for just about everything. And
 
 ### directory structure
 
-The directory structure is as follows.
+The directory structure for servers setup by _multipool_ is radically different then vanilla YiiMP servers. Take time to learn the new directory structure to prevent issues and headaches. 
 
 For YiiMP Single Server:
 
@@ -57,7 +57,7 @@ Once you enter those two bits of information, _addport_ will randomly select an 
 
 It will also create a new file called stratum.symbol (stratum.btc) in the same directory and also in /usr/bin. A new cron job will also be created to start your coins stratum at server boot.
 
-_addport_ will automatically start the new stratum once it is created.
+_addport_ will automatically start the new stratum once it is created as well as open the port in the firewall.
 
 ### addport multiple stratum
 
