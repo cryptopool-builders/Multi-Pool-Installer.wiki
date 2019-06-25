@@ -10,7 +10,39 @@ The **ONLY** time you will use _sudo_ is for direct system commands such as,
 
 I know on the other installer it has you use sudo for just about everything. And that's because the person that cloned it from the original crombie crunch version is an idiot and changed a bunch of stuff that they shouldn't have touched. 
 
+### directory structure
 
+The directory structure is as follows.
+
+For YiiMP Single Server:
+
+Directory | Files
+:--|:-:
+/home/crypto-data/yiimp | General install location for YiiMP
+/home/crypto-data/yiimp/starts | screens and stratum sh files - you do not need to run these
+/home/crypto-data/yiimp/site | -
+/home/crypto-data/yiimp/site/web | New location for YiiMP web files
+/home/crypto-data/yiimp/site/backup | backup location for mysql DB
+/home/crypto-data/yiimp/site/configuration | New location of your serverconfig.php
+/home/crypto-data/yiimp/site/crons | New location of the `main:blocks:loop2` sh files
+/home/crypto-data/yiimp/site/log | New location for debug.log and your nginx server log
+/home/crypto-data/yiimp/site/stratum | New location for your stratum files
+/home/crypto-data/wallets | New location for wallets
+
+For YiiMP Multi Server:
+
+Directory | Files | Server
+:--|:-:|:--
+/home/crypto-data/yiimp | General install location for YiiMP | All
+/home/crypto-data/yiimp/starts | screens and stratum sh files - you do not need to run these | Web and Stratum
+/home/crypto-data/yiimp/site | - | Web and Stratum
+/home/crypto-data/yiimp/site/web | New location for YiiMP web files | Web
+/home/crypto-data/yiimp/site/backup | backup location for mysql DB | Web
+/home/crypto-data/yiimp/site/configuration | New location of your serverconfig.php | Web
+/home/crypto-data/yiimp/site/crons | New location of the `main:blocks:loop2` sh files | Web
+/home/crypto-data/yiimp/site/log | New location for debug.log and your nginx server log | Web
+/home/crypto-data/yiimp/site/stratum | New location for your stratum files | Stratum
+/home/crypto-data/wallets | New location for wallets | Daemon
 ## Commands
 
 ### motd
