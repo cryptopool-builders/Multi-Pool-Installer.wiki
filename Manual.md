@@ -2,7 +2,7 @@ There are many custom written commands to make your life a bit easier. Make sure
 
 ### sudo
 
-_sudo_ does **NOT** need to be used on any commands YiiMP related or for any coin daemon commands. 
+Do **NOT** use _sudo_ on any commands YiiMP related or for any coin daemon commands! All of these commands are ran under your user account. This includes using the _yiimp_ cli and starting, stopping, or running other cli commands for coin daemons. 
 
 The **ONLY** time you will use _sudo_ is for direct system commands such as, 
 
