@@ -56,7 +56,7 @@ You will **ONLY** run _addport_ on your first primary stratum server!! _addport_
 
 ### stratum.symbol
 
-The _stratum.symbol_ command is used to easily start | stop | restart you dedicated coin stratum screen. 
+The _stratum.symbol_ command is used to easily start | stop | restart your dedicated coin stratum screen. 
 
 Usage for the command is:
 
