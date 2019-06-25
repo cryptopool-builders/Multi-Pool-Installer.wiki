@@ -1,4 +1,4 @@
-Welcome to the Multi Pool Installer wiki! 
+Welcome to the Multi Pool Installer wiki! Please make sure to search and read to find the solution to your issues. 
 
 ## General Information
 
