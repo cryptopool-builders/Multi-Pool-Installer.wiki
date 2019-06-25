@@ -67,3 +67,11 @@ So for example BTC would be:
 ```startum.btc start btc```
 
 From there you can use _screen -r btc_ to view the stratum screen for that coin.
+
+### daemonbuilder
+
+_daemonbuilder_ is the quickest and easiest way to build most coin daemons on your pool. With _daemonbuilder_ you can add a new coin daemon, upgrade an existing coin, and if you run in to any of the most common build errors, you can easily correct them.
+
+I know I have mentioned this before but it is extremely important that you do NOT add things like libdb4.8 to the system. Servers built with multipool use custom builds and adding things in like libdb4.8 will break your server. 
+
+ 
