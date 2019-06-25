@@ -13,8 +13,10 @@ Welcome to the Multi Pool Installer wiki!
 
 ## How To Use
 
-- [User Manual](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual)
+- [General Information](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual)
   - [when to use sudo](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#sudo)
+  - [directory structure](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#directory)
+- [Commands](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#commands)
   - [motd](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#motd)
   - [stratum start non dedicated ports](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratum)
   - [addport single server](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport)
@@ -26,6 +28,8 @@ Welcome to the Multi Pool Installer wiki!
 ## Troubleshooting
 
 - [Frequently Asked Questions](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ)
+   - [multipool install](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#multipool)
+   - [yiimp errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#yiimp)
 
 ## Donations
 
