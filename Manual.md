@@ -66,4 +66,4 @@ So for example BTC would be:
 
 ```startum.btc start btc```
 
-From there you can use _screen -r btc_ to view the stratum screen for that coin. Remember 
+From there you can use _screen -r btc_ to view the stratum screen for that coin.
