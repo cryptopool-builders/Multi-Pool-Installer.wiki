@@ -8,6 +8,8 @@ The **ONLY** time you will use _sudo_ is for direct system commands such as,
 
 ```sudo apt-get update, sudo apt-get upgrade, sudo reboot, sudo nano filename, copying any files to /usr/bin, etc ```
 
+I know on the other installer it has you use sudo for just about everything. And that's because the person that cloned it from the original crombie crunch version is an idiot and changed a bunch of stuff that they shouldn't have touched. 
+
 ### motd
 
 _motd_ on any command line to refresh the system information. 
