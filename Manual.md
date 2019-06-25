@@ -45,20 +45,6 @@ Directory | Files | Server
 /home/crypto-data/wallets | New location for wallets | Daemon
 ## Commands
 
-### motd
-
-_motd_ on any command line to refresh the system information. 
-
-### stratum
-
-_stratum_ command is used to start a specific algo on non dedicated coin port enabled servers. 
-
-```stratum start | stop | restart algo```
-
-New algos that have been added since the creation of the _stratum_ command file will need to be manually added to the file for them to work.
-
-Do not confuse this with the YiiMP stratum file located in /home/crypto-data/yiimp/site/stratum
-
 ### addport
 
 If you are using dedicated coin ports the _addport_ command easily allows you to setup your new coins dedicated port, stratum config, and screen start files. 
@@ -89,6 +75,34 @@ and add your server login credentials for each of your stratum servers. The file
 
 You will **ONLY** run _addport_ on your first primary stratum server!! _addport_ will create all the needed files on your additional stratum servers automatically.
 
+### daemonbuilder
+
+_daemonbuilder_ is the quickest and easiest way to build most coin daemons on your pool. With _daemonbuilder_ you can add a new coin daemon, upgrade an existing coin, and if you run in to any of the most common build errors, you can easily correct them.
+
+_daemonbuilder_ needs to be installed prior to running. To install run _multipool_ on your daemon server and select _daemonbuilder_ from the install list.
+
+I know I have mentioned this before but it is extremely important that you do NOT add things like libdb4.8 to the system. Servers built with multipool use custom builds and adding things in like libdb4.8 will break your server. 
+
+### makefaucet
+
+_makefaucet_ command is used to setup and add coin faucets to your pool. _makefaucet_ is ran on your DB server. 
+
+### motd
+
+_motd_ on any command line to refresh the system information. 
+
+### stratum
+
+_stratum_ command is used to start a specific algo on non dedicated coin port enabled servers. 
+
+```stratum start | stop | restart algo```
+
+New algos that have been added since the creation of the _stratum_ command file will need to be manually added to the file for them to work.
+
+Do not confuse this with the YiiMP stratum file located in /home/crypto-data/yiimp/site/stratum
+
+
+
 ### stratum.symbol
 
 The _stratum.symbol_ command is used to easily start | stop | restart your dedicated coin stratum screen. 
@@ -103,12 +117,3 @@ So for example BTC would be:
 
 From there you can use _screen -r btc_ to view the stratum screen for that coin.
 
-### daemonbuilder
-
-_daemonbuilder_ is the quickest and easiest way to build most coin daemons on your pool. With _daemonbuilder_ you can add a new coin daemon, upgrade an existing coin, and if you run in to any of the most common build errors, you can easily correct them.
-
-_daemonbuilder_ needs to be installed prior to running. To install run _multipool_ on your daemon server and select _daemonbuilder_ from the install list.
-
-I know I have mentioned this before but it is extremely important that you do NOT add things like libdb4.8 to the system. Servers built with multipool use custom builds and adding things in like libdb4.8 will break your server. 
-
- 
