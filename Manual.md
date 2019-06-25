@@ -85,7 +85,7 @@ I know I have mentioned this before but it is extremely important that you do NO
 
 ### makefaucet
 
-_makefaucet_ command is used to setup and add coin faucets to your pool. _makefaucet_ is ran on your DB server. 
+_makefaucet_ command is used to setup and add coin faucets to your pool. _makefaucet_ is ran on your DB server. At this time the faucet system is a paid add-on.
 
 ### motd
 
