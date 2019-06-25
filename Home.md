@@ -28,8 +28,8 @@ Welcome to the Multi Pool Installer wiki! Please make sure to search and read to
 ## Troubleshooting
 
 - [Frequently Asked Questions](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ)
-   - [multipool install](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#multipool)
-   - [yiimp errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#yiimp)
+   - [multipool install](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#multipool)
+   - [yiimp errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#yiimp)
 
 ## Donations
 
