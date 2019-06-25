@@ -19,7 +19,7 @@ Welcome to the Multi Pool Installer wiki!
   - [stratum start non dedicated ports](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratum)
   - [addport Single Server](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport)
   - [addport Multiple Stratums](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport-multiple-stratum)
-  - [stratum.symbol](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratum-symbol)
+  - [stratum.symbol](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratumsymbol)
   - [daemonbuilder](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#daemonbuilder)
     - [fixing build errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#fixing-build-errors)
     
