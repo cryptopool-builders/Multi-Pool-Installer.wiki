@@ -83,6 +83,41 @@ _daemonbuilder_ needs to be installed prior to running. To install run _multipoo
 
 I know I have mentioned this before but it is extremely important that you do NOT add things like libdb4.8 to the system. Servers built with multipool use custom builds and adding things in like libdb4.8 will break your server. 
 
+
+### manually building wallets
+
+If for some reason the daemonbuilder does not work for your coin build, you can manually build a wallet by pasting these commands:
+
+```
+source /etc/functions.sh
+source /etc/multipool.conf
+source $HOME/multipool/daemon_builder/.my.cnf
+cd $STORAGE_ROOT/daemon_builder/temp_coin_builds
+git clone GIT LINK
+cd DIR
+sh autogen.sh
+sudo chmod 777 share/genbuild.sh
+sudo chmod 777 leveldb/build_detect_platform
+```
+
+If your coin requires Berkely 4.x 
+
+```./configure CPPFLAGS="-I${STORAGE_ROOT}/berkeley/db4/include -O2" LDFLAGS="-L${STORAGE_ROOT}/berkeley/db4/lib" --without-gui --disable-tests```
+
+else
+
+```./configure CPPFLAGS="-I${STORAGE_ROOT}/berkeley/db5/include -O2" LDFLAGS="-L${STORAGE_ROOT}/berkeley/db5/lib" --without-gui --disable-tests```
+
+```make -j$(nproc)```
+
+```
+cd src
+sudo strip coind coin-cli
+sudo cp -r coind coin-cli /usr/bin
+```
+
+From there then use the commands provided in the coin admin of yiimp to create the coin directory and config file. 
+
 ### makefaucet
 
 _makefaucet_ command is used to setup and add coin faucets to your pool. _makefaucet_ is ran on your DB server. At this time the faucet system is a paid add-on.
