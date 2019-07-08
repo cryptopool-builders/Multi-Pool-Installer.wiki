@@ -140,7 +140,7 @@ Do not confuse this with the YiiMP stratum file located in /home/crypto-data/yii
 
 ### stratum.symbol
 
-The _stratum.symbol_ command is used to easily start | stop | restart your dedicated coin stratum screen and only used with servers built with dedicated coin ports enabled. 
+The _stratum.symbol_ command is used to easily start | stop | restart your dedicated coin stratum screen and only used with servers built with dedicated coin ports enabled. * This command is created only after you run _addport_!
 
 Usage for the command is:
 
