@@ -1,1 +1,41 @@
-.
+## What SSH programs should I use?
+This installer has been verified to work properly with:
+- Solar-PuTTY - https://www.solarwinds.com/free-tools/solar-putty
+- PuTTY -  https://www.putty.org/
+
+Other clients may produce visual errors.
+
+## How do I upgrade to the latest code?
+First off, do NOT make any direct edits to the code on your server. Instead, whenever a new release is posted you must always run:
+
+_curl https://raw.githubusercontent.com/cryptopool-builders/Multi-Pool-Installer/master/bootstrap.sh | bash_
+
+and select the installer you wish to update. This will download the newest version. If you get an error during update that files have been changed, you can run:
+
+_sudo rm -r $HOME/multipool_
+
+and then download the installer again.
+
+## The daemonbuilder is throwing "menu2.sh: line 14: [: 1: unary operator expected"
+This will sometimes happen right after installing daemonbuiler. If it drops you to the command line just type:
+
+_daemonbuilder_
+
+## On launch I get the error 'error: cannot open tty-output'
+This occurs when you SU to the user, you must log out of your system and log back in as the user.
+
+## After rebooting the server I get 'Internal Server Error
+error_log(/home/crypto-data/yiimp/site/log/debug.log): failed to open stream: Permission denied' when trying to access the admin page.
+First off make sure you have rebooted the server after the installer completed.
+
+If you did reboot and in the MOTD the debug is showing as stopped, run the following commands:
+
+- source /etc/multipool.conf
+- sudo chmod 777 $STORAGE_ROOT/yiimp/site/log/.
+- sudo chmod 777 $STORAGE_ROOT/yiimp/site/log/debug.log
+
+Reboot the server and verify debug is running. You should now be able to access your admin section.
+
+## After rebooting the server for the first time, debug is showing as stopped. All other screens are running:
+For some reason, some builds do not set the permissions correctly during the installation. The above fix will fix this issue as well.
+
