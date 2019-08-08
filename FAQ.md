@@ -1,3 +1,5 @@
+### Multipool
+
 ## What SSH programs should I use?
 This installer has been verified to work properly with:
 - Solar-PuTTY - https://www.solarwinds.com/free-tools/solar-putty
@@ -39,3 +41,4 @@ Reboot the server and verify debug is running. You should now be able to access 
 ## After rebooting the server for the first time, debug is showing as stopped. All other screens are running:
 For some reason, some builds do not set the permissions correctly during the installation. The above fix will fix this issue as well.
 
+### YiiMP
