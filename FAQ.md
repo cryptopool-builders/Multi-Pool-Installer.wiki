@@ -31,9 +31,9 @@ First off make sure you have rebooted the server after the installer completed.
 
 If you did reboot and in the MOTD the debug is showing as stopped, run the following commands:
 
-- source /etc/multipool.conf
-- sudo chmod 777 $STORAGE_ROOT/yiimp/site/log/.
-- sudo chmod 777 $STORAGE_ROOT/yiimp/site/log/debug.log
+- _source /etc/multipool.conf_
+- _sudo chmod 777 $STORAGE_ROOT/yiimp/site/log/._
+- _sudo chmod 777 $STORAGE_ROOT/yiimp/site/log/debug.log_
 
 Reboot the server and verify debug is running. You should now be able to access your admin section.
 
