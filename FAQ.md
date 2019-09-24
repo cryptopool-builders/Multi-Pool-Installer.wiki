@@ -26,8 +26,7 @@ _daemonbuilder_
 ## On launch I get the error 'error: cannot open tty-output'
 This occurs when you SU to the user, you must log out of your system and log back in as the user.
 
-## After rebooting the server I get 'Internal Server Error
-error_log(/home/crypto-data/yiimp/site/log/debug.log): failed to open stream: Permission denied' when trying to access the admin page.
+## After rebooting the server I get 'Internal Server Error error_log(/home/crypto-data/yiimp/site/log/debug.log): failed to open stream: Permission denied' when trying to access the admin page.
 First off make sure you have rebooted the server after the installer completed.
 
 If you did reboot and in the MOTD the debug is showing as stopped, run the following commands:
