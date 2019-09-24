@@ -46,4 +46,10 @@ For some reason, some builds do not set the permissions correctly during the ins
 Another stratum screen is launched for the same algo/port.
 
 ## Error Payout : error -1: json value is not a boolean as expected:
-Edit /home/crypto-data/yiimp/site/web/yaamp/core/backend/payment.php and On line 57 you will need to add : $coin->symbol == 'XXX'
+Edit the following file
+
+/home/crypto-data/yiimp/site/web/yaamp/core/backend/payment.php
+
+and on line 57 you will need to add : 
+
+_$coin->symbol == 'XXX'_
