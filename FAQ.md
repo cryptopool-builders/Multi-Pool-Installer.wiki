@@ -45,6 +45,9 @@ For some reason, some builds do not set the permissions correctly during the ins
 ## Error Stratum : ERROR : 98 bind:
 Another stratum screen is launched for the same algo/port.
 
+## Error YiiMP Coin Admin : RPC Error: error -8: label argument must be a valid label name or "*":
+Add the line deprecatedrpc=accounts to your coind.conf
+
 ## Error Payout : error -1: json value is not a boolean as expected:
 Edit the following file
 
