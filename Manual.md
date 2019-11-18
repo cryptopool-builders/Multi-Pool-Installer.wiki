@@ -87,7 +87,7 @@ I know I have mentioned this before but it is extremely important that you do NO
 
 if _daemonbuilder_ fails to build a coin automatically the first round, depending on the error shown, you can run _daemonbuilder_ again and select **Daemon Build Failed - Help!** This will open a menu with some of the most common reasons for a build to fail. Just select the option that fits your build error message. 
 
-If a coin build fails, you must try to run the repair options before using _daemonbuilder_ to build another coin. 
+If a coin build fails, you must run the repair options before using _daemonbuilder_ to build another coin.
 
 
 ### manually building wallets
