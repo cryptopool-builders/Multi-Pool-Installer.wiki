@@ -21,7 +21,7 @@ Welcome to the Multi Pool Installer wiki! Please make sure to search and read to
   - [addport multiple stratums](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport-multiple-stratum)
   - [daemonbuilder](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#daemonbuilder)
     - [daemonbuilder build fails](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#daemonbuilder-build-fails)
-    - [manually building wallets](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#manually-building-wallets)
+    - [manually building wallets](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#manually-building-wallets)
   - [makefaucet](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#makefaucet)
   - [motd](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#motd)
   - [stratum start non dedicated ports](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#stratum)
@@ -32,6 +32,7 @@ Welcome to the Multi Pool Installer wiki! Please make sure to search and read to
 - [Frequently Asked Questions](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ)
    - [multipool install](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#multipool)
    - [daemonbuilder build fails](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#daemonbuilder-build-fails)
+   - [manually building wallets](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#manually-building-wallets)
    - [yiimp errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/FAQ#yiimp)
 
 ## Donations
