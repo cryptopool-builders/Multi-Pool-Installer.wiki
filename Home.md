@@ -20,7 +20,7 @@ Welcome to the Multi Pool Installer wiki! Please make sure to search and read to
   - [addport single server](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport)
   - [addport multiple stratums](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#addport-multiple-stratum)
   - [daemonbuilder](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#daemonbuilder)
-    - [fixing build errors](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#fixing-build-errors)
+    - [daemonbuilder build fails](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#daemonbuilder-build-fails)
     - [manually building wallets](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#manually-building-wallets)
   - [makefaucet](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#makefaucet)
   - [motd](https://github.com/cryptopool-builders/Multi-Pool-Installer/wiki/Manual#motd)
