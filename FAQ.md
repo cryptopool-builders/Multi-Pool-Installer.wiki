@@ -42,7 +42,7 @@ For some reason, some builds do not set the permissions correctly during the ins
 
 ### daemonbuilder
 
-### daemonbuilder build fails
+## daemonbuilder build fails
 
 if _daemonbuilder_ fails to build a coin automatically the first round, depending on the error shown, you can run _daemonbuilder_ again and select **Daemon Build Failed - Help!** This will open a menu with some of the most common reasons for a build to fail. Just select the option that fits your build error message. 
 
